@@ -79,7 +79,7 @@ export function EventCard({ event, onClick }) {
 
         <button
           className={`event-card__button ${isSoldOut ? 'event-card__button--disabled' : ''}`}
-          onClick={handleRegister}
+          onClick={handleClick}
           disabled={isSoldOut}
         >
           {isSoldOut ? 'Нет билетов' : 'Зарегистрироваться'}
